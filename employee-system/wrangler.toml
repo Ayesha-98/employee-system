@@ -1,0 +1,8 @@
+name = "employee-system"
+main = "src/index.js"
+compatibility_date = "2024-12-18"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "employee-db"
+database_id = "ae61ceb2-5ced-4366-a375-dc7e5c5953c5"  
